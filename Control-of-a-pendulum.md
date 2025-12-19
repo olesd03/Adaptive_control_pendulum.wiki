@@ -167,12 +167,18 @@ In simulink it looks like:
 
 ## Testing with a constant reference point
 
-<img width="951" height="1027" alt="bilde" src="https://github.com/user-attachments/assets/ed05f300-cab5-49f0-a67d-7e3890f705e8" />
+Tests were conducted where
+$k=10$, $K_d=1$, $K_p=6$,
+$\Gamma=\text{diag} \left(1,10,10\right) $, the initial guess of a being $10\cdot a$ 
 
+and $q_d$ was stepped between the values
+$-60^\circ$, $+60^\circ$ and $0^\circ$.
 
+<img width="958" height="1032" alt="bilde" src="https://github.com/user-attachments/assets/9b439878-e5ce-4fcf-b5b5-6d2d37f7395c" />
 
+The behaviour of the controller coefficient estimates:
 
-
+<img width="958" height="1032" alt="bilde" src="https://github.com/user-attachments/assets/1dc3801d-22d2-4daf-a05a-b91a8e1b9bd5" />
 
 
 
