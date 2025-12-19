@@ -180,6 +180,11 @@ The behaviour of the controller coefficient estimates:
 
 <img width="958" height="1032" alt="bilde" src="https://github.com/user-attachments/assets/1dc3801d-22d2-4daf-a05a-b91a8e1b9bd5" />
 
+A similar test was conducted, only now, measurement noise was added to q. 
+
+<img width="957" height="1033" alt="bilde" src="https://github.com/user-attachments/assets/5d4559e9-a187-4d99-9dc0-40f2a3d5e5f3" />
+
+
 
 
 
